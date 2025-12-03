@@ -1,0 +1,1 @@
+/home/ivan/Projects/task2-Trinitron/target/debug/task2: /home/ivan/Projects/task2-Trinitron/src/calculator.rs /home/ivan/Projects/task2-Trinitron/src/main.rs /home/ivan/Projects/task2-Trinitron/src/shapes.rs /home/ivan/Projects/task2-Trinitron/src/tests.rs
